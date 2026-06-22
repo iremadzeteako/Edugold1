@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EduGold — სასწავლო პორტალი</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Crimson+Pro:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Ambient background particles -->
+  <div class="ambient" id="ambient"></div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-symbol">✦</span>
+      <span class="logo-text">EduGold</span>
+    </div>
+    <nav class="breadcrumb" id="breadcrumb" style="display:none;">
+      <button class="back-btn" id="backBtn" onclick="goHome()">
+        <span class="back-arrow">←</span> საგნები
+      </button>
+      <span class="breadcrumb-sep">·</span>
+      <span class="breadcrumb-current" id="breadcrumbCurrent"></span>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT WRAPPER -->
+  <main class="main-content">
+
+    <!-- HOME VIEW: Subject Cards -->
+    <section class="view" id="homeView">
+      <div class="hero-text">
+        <p class="hero-eyebrow">სასწავლო პლატფორმა</p>
+        <h1 class="hero-title">აირჩიე <em>საგანი</em></h1>
+        <p class="hero-sub">შეისწავლე ქართული ლიტერატურა, ინგლისური და ისტორია</p>
+      </div>
+
+      <div class="subject-grid">
+        <div class="subject-card" data-subject="georgian" onclick="showSubject('georgian')">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <div class="card-icon">ქ</div>
+            <h2 class="card-title">ქართული</h2>
+            <p class="card-desc">ლიტერატურა და ტექსტები</p>
+            <div class="card-count">6 ტექსტი</div>
+            <div class="card-arrow">→</div>
+          </div>
+        </div>
+
+        <div class="subject-card" data-subject="english" onclick="showSubject('english')">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <div class="card-icon">E</div>
+            <h2 class="card-title">English</h2>
+            <p class="card-desc">Literature & Language</p>
+            <div class="card-count">6 texts</div>
+            <div class="card-arrow">→</div>
+          </div>
+        </div>
+
+        <div class="subject-card" data-subject="history" onclick="showSubject('history')">
+          <div class="card-glow"></div>
+          <div class="card-inner">
+            <div class="card-icon">ი</div>
+            <h2 class="card-title">ისტორია</h2>
+            <p class="card-desc">საქართველოს ისტორია</p>
+            <div class="card-count">6 თემა</div>
+            <div class="card-arrow">→</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUBJECT VIEW: Texts/Content -->
+    <section class="view" id="subjectView" style="display:none;">
+      <div class="subject-header" id="subjectHeader">
+        <h2 class="subject-view-title" id="subjectTitle"></h2>
+        <p class="subject-view-sub" id="subjectSub"></p>
+      </div>
+      <div class="texts-grid" id="textsGrid"></div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <span class="footer-symbol">✦</span>
+    <span>EduGold · სასწავლო პორტალი · 2024</span>
+    <span class="footer-symbol">✦</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
